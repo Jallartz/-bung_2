@@ -1,3 +1,6 @@
+// Datei: src/p1/P1_main.java
+package p1;
+
 import java.util.Scanner;
 
 public class uebung {
